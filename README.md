@@ -1,5 +1,8 @@
 <div align="center">
 <h1>Wound Healing Prediction</h1>
+
+<a href="https://richmondsin.github.io/Wound-Healing-Prediction/"><img src="assets/wound_healing_cover.gif" alt="From the first visit, the model predicts healing within 1, 3 and 6 months, with AUC 0.80, 0.74 and 0.70" width="100%"></a>
+
 <h2>Machine Learning for Prognostication: Harnessing Chronic Wound Registry Data for Predicting Wound Healing Outcomes</h2>
 
 [Richmond J. X. Sin](https://richmondsin.github.io/)<sup>1,4</sup>,
@@ -23,7 +26,7 @@ Rosa Q. Y. So<sup>1,2,4</sup>
 This repository hosts the project page of the paper, published at RAAI 2024.
 
 > [!NOTE]
-> The research code and data are not released. This repository contains only the project page.
+> The research code and data are not released. This repository contains only the project page and its media.
 
 Chronic wounds can lead to amputations that earlier treatment might have avoided. We train a gradient boosting model on a
 chronic wound registry to predict, from a patient's first visit, whether a wound will heal within 1, 3 or 6 months.
